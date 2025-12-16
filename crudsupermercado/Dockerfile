@@ -26,4 +26,4 @@ COPY --from=builder /app/target/crudsupermercado-0.0.1.jar app.jar
 EXPOSE 8080
 
 # Comando para iniciar
-ENTRYPOINT ["java", "-Dserver.port=${PORT:-8080}", "-jar", "app.jar"]
+ENTRYPOINT ["java", "-Dserver.port=8080", "-jar", "app.jar"]
